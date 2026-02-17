@@ -4,13 +4,13 @@ import Layout from '../layouts/Layout.astro';
 
 <Layout title="Welcome to Astro.">
   <div class="flex flex-col min-h-screen">
-    <header class="px-4 py-12 flex items-center justify-start overflow-hidden">
-      <img src="/images/Label.png" alt="Lavel Logo" class="h-24 w-auto -translate-x-1/3" />
+    <header class="relative h-48 overflow-hidden">
+      <img src="/images/Label.png" alt="Lavel Logo" class="absolute top-1/2 -translate-y-1/2 left-0 -translate-x-1/6 w-200 h-auto" />
     </header>
 
     <main class="flex-grow grid md:grid-cols-12 gap-4 p-4">
-      <div class="rounded-lg p-4 flex items-center justify-center md:col-span-6">
-        <div class="group relative h-96">
+      <div class="rounded-lg flex items-center justify-center md:col-span-6">
+        <div class="group relative h-[25rem]">
           <img 
             src="/images/LogoHero.png" 
             alt="App Screenshot"
@@ -23,7 +23,7 @@ import Layout from '../layouts/Layout.astro';
           />
         </div>
       </div>
-      <div class="h-140 rounded-lg p-4 flex items-center justify-center md:col-span-6">
+      <div class="rounded-lg flex items-center justify-center md:col-span-6 h-[35rem]">
         <img src="/images/Movile.jpg" alt="Mobile App Screenshot" class="h-full w-auto object-contain rounded-md" />
       </div>
     </main>
