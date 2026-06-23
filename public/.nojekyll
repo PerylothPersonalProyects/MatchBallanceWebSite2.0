@@ -1,0 +1,2 @@
+# Empty marker file — Astro copies this to dist/ during build.
+# Prevents GitHub Pages from treating _astro/ paths as Jekyll-special.
