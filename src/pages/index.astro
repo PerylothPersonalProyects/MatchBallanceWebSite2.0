@@ -2,7 +2,7 @@
 import Layout from '../layouts/Layout.astro';
 
 const base = import.meta.env.BASE_URL;
-const reel = `${base}/videos/matchball-reel-v1.mp4`;
+const reel = `${base}/videos/matchball-reel-v2.mp4`;
 const poster = `${base}/images/poster.jpg`;
 const logo = `${base}/images/LogoHero.png`;
 ---
@@ -46,6 +46,9 @@ const logo = `${base}/images/LogoHero.png`;
 					Tu navegador no puede reproducir el video.
 					<a href={reel}>Descargalo acá</a>.
 				</video>
+				<a class="dl" href={reel} download="matchball-reel.mp4">
+					Descargar reel · 21 s · MP4
+				</a>
 			</div>
 		</main>
 
@@ -175,6 +178,22 @@ const logo = `${base}/images/LogoHero.png`;
 		border-radius: 20px;
 		background: #000;
 		box-shadow: 0 30px 80px rgba(80, 40, 200, 0.45);
+	}
+
+	.dl {
+		display: block;
+		width: fit-content;
+		margin: 12px auto 0;
+		padding: 9px 16px;
+		border: 1px solid rgba(150, 120, 255, 0.45);
+		border-radius: 999px;
+		color: #e2dbff;
+		font-size: 13px;
+		text-decoration: none;
+	}
+
+	.dl:hover {
+		background: rgba(120, 80, 255, 0.18);
 	}
 
 	.foot {
