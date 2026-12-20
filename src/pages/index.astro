@@ -209,7 +209,9 @@ const logo = `${base}/images/LogoHero.png`;
 		}
 
 		.hero {
-			grid-template-columns: 1fr;
+			/* minmax(0, 1fr): con `1fr` a secas el min-content del <video width=1080>
+			   empuja la columna y rompe el mobile. */
+			grid-template-columns: minmax(0, 1fr);
 			gap: 26px;
 			padding-bottom: 28px;
 		}
